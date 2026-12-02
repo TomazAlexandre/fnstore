@@ -1,0 +1,2 @@
+Coloque aqui as fotos dos produtos (JPG), com o nome  <id>-1.jpg, <id>-2.jpg, <id>-3.jpg
+Exemplo: fn-art-01-1.jpg. A lista completa de nomes está no LEIA-ME.md da pasta raiz.

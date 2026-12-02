@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carrinho — FN Design</title>
+<meta name="description" content="Revise seu pedido e finalize sua compra.">
+<meta property="og:title" content="Carrinho — FN Design">
+<meta property="og:description" content="Revise seu pedido e finalize sua compra.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og.jpg">
+<meta name="theme-color" content="#1F262E">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="carrinho">
+<div id="site-header"></div>
+<main>
+
+<div class="page-head"><div class="wrap"><h1>Carrinho</h1></div></div>
+<div class="wrap">
+  <div id="cart-empty" class="empty" style="padding:90px 0"><h2>Seu carrinho está vazio</h2><p style="margin:12px 0 26px">Explore as obras e peças da FN Design.</p><a class="btn" href="loja.html">Ir para a loja</a></div>
+  <div id="cart-full" class="cart-grid" style="display:none">
+    <div><div id="items"></div><p style="margin-top:20px"><a class="link" href="loja.html">Continuar comprando</a></p></div>
+    <aside class="summary"><h3>Resumo e entrega</h3><div id="sum"></div>
+      <form class="form" id="checkout" style="margin-top:24px">
+        <div><label for="nome">Nome completo</label><input id="nome" name="nome" required autocomplete="name"></div>
+        <div class="two"><div><label for="email">E-mail</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div><label for="telefone">WhatsApp / telefone</label><input id="telefone" name="telefone" type="tel" required autocomplete="tel"></div></div>
+        <div class="two"><div><label for="cep">CEP</label><input id="cep" name="cep" required inputmode="numeric" placeholder="00000-000" autocomplete="postal-code"></div>
+          <div><label for="uf">Estado</label><select id="uf" name="uf" required><option value="">UF</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option></select></div></div>
+        <div><label for="cidade">Cidade</label><input id="cidade" name="cidade" required autocomplete="address-level2"></div>
+        <div><label for="endereco">Endereço (rua, número, complemento)</label><input id="endereco" name="endereco" required autocomplete="street-address"></div>
+        <div><label for="pagamento">Pagamento preferido</label><select id="pagamento" name="pagamento"><option>Pix</option><option>Cartão de crédito</option><option>Boleto</option></select></div>
+        <div><label for="obs">Observações (opcional)</label><textarea id="obs" name="obs" rows="2"></textarea></div>
+        <label class="check"><input type="checkbox" required> Li e concordo com os <a href="politicas.html#termos" target="_blank" style="text-decoration:underline">termos de uso</a>, a <a href="politicas.html#trocas" target="_blank" style="text-decoration:underline">política de trocas</a> e a <a href="politicas.html#privacidade" target="_blank" style="text-decoration:underline">política de privacidade</a>.</label>
+        <button class="btn block" type="submit">Finalizar pedido</button>
+        <small class="hint">Você revisa o resumo na próxima tela. O frete e a forma de pagamento são confirmados com você antes da cobrança.</small>
+      </form></aside>
+  </div>
+  <div id="confirm" class="confirm" style="display:none">
+    <span class="eyebrow">Pedido registrado</span><h2 style="margin:10px 0 12px">Falta só enviar para a gente</h2>
+    <p class="lead" style="margin:0 auto">Envie o resumo abaixo pelo canal de sua preferência. Assim que recebermos, confirmamos o frete, o prazo e a forma de pagamento.</p>
+    <pre id="order-text"></pre>
+    <p id="demo-warn" style="display:none;color:#a33;margin-bottom:14px;font-size:.9rem">Atenção: os contatos da loja ainda não foram configurados (arquivo js/config.js). Use "Copiar resumo".</p>
+    <div class="acts"><a class="btn gold" id="send-wa" target="_blank" rel="noopener" href="#">Enviar pelo WhatsApp</a><a class="btn ghost" id="send-mail" href="#">Enviar por e-mail</a><button class="btn ghost" id="copy" type="button">Copiar resumo</button></div>
+    <p style="margin-top:26px"><a class="link" href="loja.html">Voltar à loja</a></p>
+  </div>
+</div>
+
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
